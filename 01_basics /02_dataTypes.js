@@ -20,3 +20,36 @@
 console.log(typeof undefined);
 console.log(typeof null);
 
+//small excercise
+const results = [
+  { test: "Login", status: "pass" },
+  { test: "Upload policy", status: "fail" },
+  { test: "Export report", status: "pass" }
+];
+
+console.log(results);
+console.table(results);
+console.error("1 test failed");
+
+const platformName = "Chai Aur Code";
+let bugFound = 0;
+let modules =3 ;
+
+bugFound += 2 ;
+modules += 1 ; 
+
+console.table([platformName, `bugfound=${bugFound}, modules=${modules}`]);
+
+let bug = {
+    id : 1 ,
+    title : "Page crash Due to Null operator",
+    severity : "High",
+    isFixed : false,
+    assignee : null,
+    tags : ["UI", "Crash", "Null Operator"]
+}
+
+console.log(bug);
+console.log(typeof bug.id, typeof bug.title, typeof bug.severity, typeof bug.isFixed, typeof bug.assignee, typeof bug.tags);
+
+
