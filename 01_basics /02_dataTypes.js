@@ -40,10 +40,10 @@ modules += 1 ;
 
 console.table([platformName, `bugfound=${bugFound}, modules=${modules}`]);
 
-let bug = {
-    id : 1 ,
+const bug = {
+    id : "1",
     title : "Page crash Due to Null operator",
-    severity : "High",
+    severity : 2,
     isFixed : false,
     assignee : null,
     tags : ["UI", "Crash", "Null Operator"]
@@ -51,5 +51,6 @@ let bug = {
 
 console.log(bug);
 console.log(typeof bug.id, typeof bug.title, typeof bug.severity, typeof bug.isFixed, typeof bug.assignee, typeof bug.tags);
+console.log("Assignee:", bug.assignee ?? "Unassigned");
 
 
